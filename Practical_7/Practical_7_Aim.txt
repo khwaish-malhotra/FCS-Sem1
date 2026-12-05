@@ -1,0 +1,24 @@
+PRACTICAL 7
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Version control and fundamental Git operations
+
+AIM / OBJECTIVE:
+To understand Distributed Version Control and perform basic Git operations: install and
+configure Git, create a repository (git init), stage (git add), commit (git commit), and
+view history (git log --oneline/--stat).
+
+REQUIREMENTS:
+Git, Linux terminal
+
+FILES IN THIS FOLDER:
+Practical_7.sh - complete Git command sequence of the lab
+Practical_7_Aim.txt - this file
+
+RESULT:
+Git was installed and configured, a repository was created, files were staged and
+committed, and the commit history was viewed using git log with its formatting options.

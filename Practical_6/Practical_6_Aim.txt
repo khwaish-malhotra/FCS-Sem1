@@ -1,0 +1,30 @@
+PRACTICAL 6
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Linux memory management: free, vmstat, memory allocation system calls (malloc, sbrk)
+
+AIM / OBJECTIVE:
+To analyse how memory is allocated and used by running processes: system-wide memory
+with free and vmstat, heap growth with sbrk(), malloc behaviour (brk vs mmap) using
+strace, and virtual (VIRT) vs resident (RSS) memory using pmap and /proc/[pid].
+
+REQUIREMENTS:
+Linux, GCC, strace, pmap, terminal
+
+FILES IN THIS FOLDER:
+Practical_6.c        - sbrk_demo: moves the program break by 128 KB
+Practical_6_malloc.c - malloc_demo: small (brk) vs large (mmap) allocation
+Practical_6_mem.c    - mem_demo: 100 MB malloc then memset to show demand paging
+Practical_6.sh       - commands (free, vmstat, strace, pmap)
+Run:  gcc Practical_6.c -o sbrk_demo && ./sbrk_demo
+Practical_6_Aim.txt - this file
+
+RESULT:
+System-wide memory usage was analysed using free and vmstat; heap growth was observed
+using sbrk(); malloc's use of heap (brk) for small and mmap for large allocations was
+observed using strace; and virtual vs resident memory was demonstrated using pmap and
+/proc/[pid]/status.

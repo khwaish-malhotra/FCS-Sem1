@@ -1,0 +1,25 @@
+PRACTICAL 12
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Virtualization - Creating and Using a Virtual Machine
+
+AIM / OBJECTIVE:
+To understand virtualization by creating and using a virtual machine in Oracle
+VirtualBox (VM Ubuntu-Lab, 2 GB RAM, 20 GB dynamically allocated VDI disk) and running
+basic Linux commands in it.
+
+REQUIREMENTS:
+Computer with minimum 4 GB RAM, Oracle VirtualBox, Ubuntu ISO, Internet
+
+FILES IN THIS FOLDER:
+Practical_12.sh - Linux commands run inside the VM (VM creation is GUI based and
+described in the script header)
+Practical_12_Aim.txt - this file
+
+RESULT:
+A virtual machine named Ubuntu-Lab was created using VirtualBox, Ubuntu was installed,
+and basic Linux operations were performed, demonstrating virtualization.

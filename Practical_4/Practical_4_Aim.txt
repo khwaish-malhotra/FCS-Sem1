@@ -1,0 +1,25 @@
+PRACTICAL 4
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Basic and user status commands: su, sudo, man, help, history, who, whoami, id, uname,
+uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+AIM / OBJECTIVE:
+To verify user identity and sessions, use su/sudo for privilege control, monitor system
+status (uname, uptime, free, hostname, date, cal), and use man/help/history, clear and
+reboot.
+
+REQUIREMENTS:
+Linux terminal (bash), sudo privileges
+
+FILES IN THIS FOLDER:
+Practical_4.sh - commands of the lab (su, sudo, reboot are commented out as they need a
+password / restart the system)
+Practical_4_Aim.txt - this file
+
+RESULT:
+The basic and user status commands were studied and executed successfully.

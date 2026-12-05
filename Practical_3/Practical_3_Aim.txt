@@ -1,0 +1,23 @@
+PRACTICAL 3
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
+
+AIM / OBJECTIVE:
+To manage the Linux directory hierarchy using pwd (-L, -P), cd, mkdir (-p, -m, -v) and
+rmdir (-p, -v), including symbolic-link path handling and safe cleanup.
+
+REQUIREMENTS:
+Linux terminal (bash)
+
+FILES IN THIS FOLDER:
+Practical_3.sh - commands demonstrating pwd, cd, mkdir and rmdir with their options
+Practical_3_Aim.txt - this file
+
+RESULT:
+The directory-oriented commands pwd, cd, mkdir and rmdir were executed successfully with
+their options.

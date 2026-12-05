@@ -1,0 +1,27 @@
+PRACTICAL 10
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Cloud Computing Service Models - IaaS, PaaS and SaaS
+
+AIM / OBJECTIVE:
+To understand the cloud service models IaaS, PaaS and SaaS and perform a simple cloud-
+based practical activity.
+IaaS = rent a computer/server (Google Compute Engine, Amazon EC2); PaaS = develop and
+run applications without managing servers (Google App Engine); SaaS = use software
+online (Gmail, Google Docs).
+
+REQUIREMENTS:
+Internet, Google Cloud account, browser
+
+FILES IN THIS FOLDER:
+Practical_10.sh - commands run on the cloud VM (Part A, IaaS); Parts B (App Engine) and
+C (Google Docs) are browser-based
+Practical_10_Aim.txt - this file
+
+RESULT:
+IaaS, PaaS and SaaS were studied. IaaS was demonstrated by creating a cloud VM, while
+PaaS and SaaS were understood through cloud platforms and online software.

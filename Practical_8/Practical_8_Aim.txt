@@ -1,0 +1,24 @@
+PRACTICAL 8
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Basic Linux command-line operations for file management, navigation, viewing and help
+
+AIM / OBJECTIVE:
+To perform file and directory management (touch, mkdir, cp, mv, rm, rmdir), navigation
+(pwd, cd, ls), file viewing (cat, less, head, tail) and obtain help (man, whatis, info,
+--help) from the terminal.
+
+REQUIREMENTS:
+Linux terminal (bash)
+
+FILES IN THIS FOLDER:
+Practical_8.sh - commands of the lab
+Practical_8_Aim.txt - this file
+
+RESULT:
+Basic Linux command-line operations for navigation, file and directory management, file
+viewing and obtaining command help were learned and executed successfully.

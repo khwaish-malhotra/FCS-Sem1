@@ -1,0 +1,24 @@
+PRACTICAL 11
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Creating and Configuring a Cloud-Based Virtual Machine (Experiment No. 11)
+
+AIM / OBJECTIVE:
+To create and configure a cloud-based Ubuntu VM on Google Cloud Compute Engine and
+perform basic Linux operations on it (pwd, ls, mkdir, cd, echo, cat, whoami, free -h, df
+-h, uname -a).
+
+REQUIREMENTS:
+Google Cloud account, browser, Ubuntu VM (cloud-lab-vm)
+
+FILES IN THIS FOLDER:
+Practical_11.sh - Linux commands executed on the VM
+Practical_11_Aim.txt - this file
+
+RESULT:
+A cloud-based Ubuntu Linux VM was created and configured, and basic Linux operations
+were performed successfully.

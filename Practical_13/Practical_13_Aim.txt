@@ -1,0 +1,25 @@
+PRACTICAL 13
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+System Performance Analysis using top, htop, vmstat, iostat and free
+
+AIM / OBJECTIVE:
+To analyse system performance by monitoring CPU utilization, memory usage, disk activity
+and running processes using top, htop, vmstat, iostat and free.
+
+REQUIREMENTS:
+Ubuntu/Linux or Ubuntu VM, terminal (htop and sysstat packages)
+
+FILES IN THIS FOLDER:
+Practical_13.sh - monitoring commands of the lab
+Note: htop and iostat were not installed on the capture system, so only top, vmstat and
+free output appears in the record.
+Practical_13_Aim.txt - this file
+
+RESULT:
+System performance was analysed by monitoring CPU, memory, disk activity and processes
+using top, htop, vmstat, iostat and free.

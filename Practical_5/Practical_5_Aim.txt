@@ -1,0 +1,29 @@
+PRACTICAL 5
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Process creation and management using fork(), exec() and wait()
+
+AIM / OBJECTIVE:
+To create and manage processes with the system calls fork(), exec() and wait(), and to
+study parent-child relationships and the process lifecycle in Linux (PID, PPID, ps,
+pstree).
+
+REQUIREMENTS:
+Linux, GCC, terminal
+
+FILES IN THIS FOLDER:
+Practical_5.c      - fork_demo: creates a child and prints PID/PPID
+Practical_5_exec.c - exec_demo: child replaces its image with 'ls -l' using execlp()
+Practical_5_wait.c - wait_demo: parent waits for child and reads exit status 42
+Practical_5.sh     - compile and run commands
+Run:  gcc -Wall Practical_5.c -o fork_demo && ./fork_demo
+Practical_5_Aim.txt - this file
+
+RESULT:
+Child processes were created using fork(), the process image was replaced using exec(),
+and the parent was synchronized with the child using wait(); the child's exit status
+code (42) was retrieved by the parent.

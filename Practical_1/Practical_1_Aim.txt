@@ -1,0 +1,34 @@
+PRACTICAL 1
+============================================================
+Name: Khwaish Malhotra | Roll No.: 2610990803
+Subject: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+Submitted To: Dr. Sunil Gupta
+
+TITLE:
+Installation: Configuration & Customisation of Linux; Introduction to GCC Compiler; Time
+Stamping and Automating the Execution using Makefile
+
+AIM / OBJECTIVE:
+(a) To install and configure a Linux distribution (Ubuntu) on an Oracle VirtualBox
+virtual machine.
+(b) To understand the GCC toolchain and the four stages of compilation (preprocessing
+-E, compilation -S, assembly -c, linking), and to compile and run a C program.
+(c) To view and modify file timestamps (atime, mtime, ctime) and to automate building a
+multi-file C program using make and a makefile.
+
+REQUIREMENTS:
+VirtualBox, Ubuntu ISO, GCC (build-essential), make, terminal
+
+FILES IN THIS FOLDER:
+Practical_1.c    - hello program compiled with gcc (part b)
+Practical_1.sh   - commands for GCC stages, timestamps (stat, touch, ls -l/-lu/-lc) and
+make
+main.c, add.c, sub.c, mul.c, calc.h, makefile - multi-file project built by make (part
+c)
+(VirtualBox installation in part a is GUI based, so it has no code file.)
+Practical_1_Aim.txt - this file
+
+RESULT:
+Linux was installed and configured on a VirtualBox VM; GCC was installed and verified, C
+programs were compiled and executed, file timestamps were viewed and modified, and the
+build of a multi-file C program was automated using a makefile.
